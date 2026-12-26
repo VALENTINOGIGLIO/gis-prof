@@ -1,0 +1,25 @@
+# Decrypted local files & runtime data (never commit plaintext back to public encrypted repo)
+.venv/
+node_modules/
+data/
+dist/
+backend/
+frontend/
+mcp/
+plugin_template/
+plugin_template_telegram/
+scripts/
+tests/
+install_core.py
+start.py
+start.bat
+start.command
+pyproject.toml
+package.json
+package-lock.json
+tsconfig.json
+mcp_config.generated.json
+.env
+__pycache__/
+*.pyc
+.DS_Store
